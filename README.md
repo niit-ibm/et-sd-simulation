@@ -12,7 +12,7 @@ The IBM Granite model for code generation can help identify and correct errors i
 
 ## Simulation Structure
 
-### Step 1: Generate the Code in Watsonx Prompt Lab
+### Preparation: Generate the Code in Watsonx Prompt Lab.
 
 **Instructions**: Begin by entering a prompt in the Watsonx Prompt Lab chat interface to generate code for a basic calculator that performs addition, subtraction, and division operations. 
     <!-- <img loading="lazy" width="30px" src="./assets/IMG1.png" alt="Watsonx PromptLB"> -->
